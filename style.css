@@ -1,0 +1,425 @@
+body{
+    background-color: rgb(3, 3, 27);
+}
+header{
+    background-color: black;
+    color: rgb(164, 97, 226);
+    margin: 0%;
+    padding: 0%;
+}
+.cabecalho{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.textlua{
+    display: flex;
+    align-items: center;
+    gap: 500px;
+}
+.textlua a {
+    text-decoration: none;
+    color: inherit;
+}
+.abasinfo {
+    display: flex;      
+    align-items: center;  
+    list-style: none; 
+   gap: 25px;
+}
+.abasinfo li {
+    background: linear-gradient(135deg, #6e1ac9, #9d4bff);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 100;
+    list-style: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px rgba(157, 75, 255, 0.5);
+    border: 1px solid #c392ff;
+}
+.abasinfo li:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(157, 75, 255, 0.8);
+    background: linear-gradient(135deg, #8b2eff, #c27cff);
+}
+.abasinfo li {
+    display: inline-flex;  
+}
+.imgcapas{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+.lados img{
+    width: 250px;
+    height: 230px;
+}
+.centro img{
+    width: 300px;
+    height: 350px;
+}
+.bemvindo{
+    color: #6e1ac9;
+    display: flex;
+    justify-content: center;
+}
+.textiniciais p {
+    color: rgb(208, 176, 238);
+    border: 3px solid #6e1ac9;
+    box-shadow: 0 0 15px rgba(110, 26, 201, 0.7); /* sombra roxa */
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    width: 90%;          /* bloco grande */
+    margin: 40px auto;   /* centraliza horizontalmente */
+    padding: 20px;       /* espaço interno */
+    border-radius: 12px; /* bordas arredondadas */
+    background: rgba(20, 0, 40, 0.4); /* leve fundo escuro */
+    backdrop-filter: blur(3px);       /* efeito transparente bonito */
+}
+.creditos{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 500px;
+    color: #6e1ac9;
+    background-color: black;
+    margin: 0%;
+    padding: 0%;
+}
+
+/*=======================PÁGINA SOBRE=============================*/
+.subtitulo{
+    display: flex;
+    justify-content: center;
+    color: #9d4bff;
+}
+.imgssobre{
+    display: flex;
+    align-items: center;
+    gap: 155px;
+}
+.resumo{
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid #a56bff;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px #7b2cffaa;
+}
+.resumo img{
+    justify-content: center;
+    width: 320px;
+    height: 425px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.resumo p{
+    max-width: 800px; 
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    backdrop-filter: blur(5px);
+    font-size: 1.1rem;
+    line-height: 1.5;
+    text-align: justify;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.diferencas p{
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid #a56bff;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px #7b2cffaa;
+}
+.caixa{
+    margin-top: 20px;
+    width: 44%;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    color: #fff;
+    line-height: 1.5;
+    font-size: 1rem;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.pp{
+    display: flex;
+    justify-content: center;
+    color: #a564fa; 
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    backdrop-filter: blur(5px);
+    font-size: 1.1rem;
+    line-height: 1.5;
+    text-align: justify;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.diferencas{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.imgsemfundo{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.autor{
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid #a56bff;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px #7b2cffaa;
+}
+.infoautor{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.infoautor p{
+    max-width: 900px; 
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    backdrop-filter: blur(5px);
+    font-size: 1.1rem;
+    line-height: 1.5;
+    text-align: justify;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.infoautor img{
+    width: 550px;
+    height: 400px;
+}
+.producao1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.producao1 img{
+    width: 1300px;
+    height: 500px;
+    margin-bottom:50px;
+}
+.producao p{
+    color:#fff;
+    font-size: 1.1rem;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid #a56bff;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px #7b2cffaa;
+}
+.subt2{
+    display: flex;
+    justify-content: center;  
+     color: rgb(208, 176, 238);
+    border: 3px solid #6e1ac9;
+    box-shadow: 0 0 15px rgba(110, 26, 201, 0.7); /* sombra roxa */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 85%;          /* bloco grande */
+    margin: 40px auto;   /* centraliza horizontalmente */
+    padding: 20px;       /* espaço interno */
+    border-radius: 12px; /* bordas arredondadas */
+    background: rgba(20, 0, 40, 0.4); /* leve fundo escuro */
+    backdrop-filter: blur(3px);       
+}
+.baixar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.baixar img{
+    width: 500px;
+    height: 550px;
+    margin-bottom: 50px;
+}
+/*====================================CURIOSIDADES===================================*/
+.curiosidades{
+    color: #c392ff;
+}
+.introd{
+    display: flex;
+    justify-content: center;  
+     color: rgb(208, 176, 238);
+    border: 3px solid #6e1ac9;
+    box-shadow: 0 0 15px rgba(110, 26, 201, 0.7); /* sombra roxa */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 85%;          /* bloco grande */
+    margin: 40px auto;   /* centraliza horizontalmente */
+    padding: 20px;       /* espaço interno */
+    border-radius: 12px; /* bordas arredondadas */
+    background: rgba(20, 0, 40, 0.4); /* leve fundo escuro */
+    backdrop-filter: blur(3px);      
+}
+.infocuri{
+    margin-top:-900px ;
+    display: flex;
+    justify-content: center;  
+     color: rgb(208, 176, 238);
+    border: 3px solid #6e1ac9;
+    box-shadow: 0 0 15px rgba(110, 26, 201, 0.7); /* sombra roxa */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+                 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width: 85%;          /* bloco grande */
+    margin: 40px auto;   /* centraliza horizontalmente */
+    padding: 20px;       /* espaço interno */
+    border-radius: 12px; /* bordas arredondadas */
+    background: rgba(20, 0, 40, 0.4); /* leve fundo escuro */
+    backdrop-filter: blur(3px);      
+}
+.nsemf{
+    display: flex;
+    justify-content: center;
+}
+.nsemf img{
+    width: 600px;
+    height: 450px;
+}
+/*=============================PERSONAGENS============================================*/
+/* CONTAINER DE CADA PERSONAGEM */
+.persona-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: rgba(110, 26, 201, 0.15); /* roxo transparente */
+    border: 2px solid #a86bff;
+    padding: 25px;
+    margin: 40px auto;
+    width: 85%;
+    border-radius: 15px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* CAIXA DOS TEXTOS */
+.nomeinfo{
+    flex: 1;
+}
+
+.nomeinfo h3{
+    color: #e4c4ff;
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 6px #6f19c5;
+}
+
+.nomeinfo p{
+    color: #dfc7ff;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* IMAGENS */
+.imgpersona img{
+    width: 230px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #c27cff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* TÍTULOS */
+.subtitulo{
+    text-align: center;
+    color: #dcb4ff;
+    margin-top: 60px;
+    font-size: 2rem;
+    text-shadow: 0 0 10px #5d12b2;
+}
+
+/* RESPONSIVIDADE (celular) */
+@media (max-width: 768px){
+    .persona-info{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imgpersona img{
+        width: 200px;
+        height: 260px;
+    }
+}
+/*====================PSICOLOGIA DO FILME ===================================*/
+.psico-coraline {
+    padding: 60px 20px;
+}
+
+.titulo-psico {
+    color: #e5ccff;
+    font-size: 2.6rem;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.box {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid #a56bff;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px #7b2cffaa;
+}
+
+.topico {
+    margin-bottom: 35px;
+}
+
+.topico h2 {
+    color: #dcb8ff;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.topico p {
+    color: #f4eaff;
+    line-height: 1.8rem;
+    font-size: 1.15rem;
+    text-align: justify;
+}
+
+.conclusao h2 {
+    color: #f0d9ff;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.conclusao p {
+    color: #f7eaff;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
